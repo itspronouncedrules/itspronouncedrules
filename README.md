@@ -1,1 +1,1 @@
-<img width="232" height="496" alt="image" src="https://github.com/user-attachments/assets/189eacba-60c8-487a-8768-387cef0ad2cc" />![](https://komarev.com/ghpvc/?username=itspronouncedrules&color=blue)
+![](https://komarev.com/ghpvc/?username=itspronouncedrules&color=blue)
